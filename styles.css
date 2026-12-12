@@ -5,6 +5,10 @@
 @import url("./tokens.css");
 @import url("./base.css");
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* Skip link */
 .skip {
   position: absolute;
@@ -80,6 +84,57 @@
 
 .nav-links a:hover {
   color: var(--color-ink);
+}
+
+/* Mobile quick-jump navigation bar (shown <= 60rem) */
+.mobile-jump-bar {
+  display: none;
+  border-top: var(--rule-hair) solid var(--color-rule);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.mobile-jump-list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  list-style: none;
+  margin: 0;
+  padding: 0 var(--gutter);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.mobile-jump-list::-webkit-scrollbar {
+  display: none;
+}
+
+.mobile-jump-list li {
+  flex: 1 0 auto;
+  scroll-snap-align: start;
+}
+
+.mobile-jump-list a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 var(--space-sm);
+  color: var(--color-ink-2);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: var(--rule-accent) solid transparent;
+  transition: color var(--dur-micro) var(--ease-out),
+              border-color var(--dur-micro) var(--ease-out);
+}
+
+.mobile-jump-list a[aria-current="location"] {
+  color: var(--color-ink);
+  border-bottom-color: var(--color-accent);
 }
 
 /* Controls: one primary recipe + quiet secondary */
@@ -949,14 +1004,35 @@
 
 /* Responsive */
 @media (max-width: 60rem) {
-  .nav-links {
+  html {
+    scroll-padding-top: 120px;
+  }
+  .nav-desktop {
     display: none;
   }
+  .mobile-jump-bar {
+    display: block;
+  }
+  .nav-inner {
+    min-height: 58px;
+    gap: var(--space-sm);
+  }
   .hero {
+    min-height: auto;
     max-height: none;
   }
   .hero-backdrop img {
-    object-position: 70% 35%;
+    object-position: 68% 32%;
+  }
+  .hero-backdrop::after {
+    background:
+      linear-gradient(180deg, var(--color-scrim-edge) 0%, var(--color-scrim-mid) 44%, var(--color-scrim-strong) 84%),
+      linear-gradient(90deg, var(--color-scrim-mid) 0%, transparent 75%);
+  }
+  .hero-content {
+    padding-top: var(--space-3xl);
+    padding-bottom: var(--space-xl);
+    gap: var(--space-lg);
   }
   .hero-ledger,
   .tab-panel,
@@ -965,6 +1041,7 @@
   .reviews-asymmetric,
   .contacts-grid {
     grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-lg);
   }
   .hero-ledger-item {
     padding-inline: 0;
@@ -976,8 +1053,26 @@
     padding-top: 0;
     border-top: 0;
   }
+  .tabs-bar {
+    margin-inline: calc(-1 * var(--gutter));
+    padding-inline: var(--gutter);
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+  .tabs-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .tab-btn {
+    scroll-snap-align: start;
+  }
   .tab-figure {
     position: static;
+  }
+  .section-head {
+    margin-bottom: var(--space-lg);
+  }
+  .reviews-top {
+    margin-bottom: var(--space-lg);
   }
 }
 
@@ -986,18 +1081,54 @@
     font-size: var(--text-lg);
     gap: var(--space-xs);
   }
-  .btn {
+  .hero-title {
+    font-size: var(--text-display-s);
+    line-height: 1.06;
+  }
+  .hero-content {
+    padding-top: var(--space-2xl);
+  }
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-sm);
+  }
+  .hero-actions .btn,
+  .reviews-footer .btn {
+    width: 100%;
+    min-height: 48px;
     padding: 0 var(--space-md);
-    font-size: var(--text-sm);
+    font-size: var(--text-md);
   }
   .btn-nav {
+    min-height: 40px;
     padding: 0 var(--space-sm);
     font-size: var(--text-xs);
+  }
+  .photo-frame-service,
+  .photo-frame-tall {
+    aspect-ratio: 4 / 3;
+  }
+  .copy-btn {
+    min-height: 44px;
+    padding: 0 var(--space-md);
+    font-size: var(--text-sm);
   }
   .modal-dialog {
     padding: var(--space-lg);
   }
   .review-lead {
     padding: var(--space-lg);
+  }
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+  .footer-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
   }
 }
