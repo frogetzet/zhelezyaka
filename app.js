@@ -70,13 +70,13 @@
     revealTargets.forEach((el) => el.classList.add('is-in'));
   }
 
-  // Highlight active section in mobile quick-jump bar
+  // Highlight active section in mobile quick-jump bar (deterministic scrollspy)
   const sectionLinks = Array.from(document.querySelectorAll('[data-section-link]'));
   const observedSections = sectionLinks
     .map((link) => document.getElementById(link.dataset.sectionLink))
     .filter(Boolean);
 
-  if (observedSections.length && 'IntersectionObserver' in window) {
+  if (observedSections.length) {
     const setActiveLink = (id) => {
       sectionLinks.forEach((link) => {
         if (link.dataset.sectionLink === id) {
@@ -87,18 +87,40 @@
       });
     };
 
-    const sectionObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveLink(entry.target.id);
-          }
-        });
-      },
-      { rootMargin: '-25% 0px -60% 0px', threshold: 0 }
-    );
+    sectionLinks.forEach((link) => {
+      link.addEventListener('click', () => setActiveLink(link.dataset.sectionLink));
+    });
 
-    observedSections.forEach((sec) => sectionObserver.observe(sec));
+    const syncActiveSection = () => {
+      const offset = 170;
+      let activeId = null;
+      for (const sec of observedSections) {
+        if (sec.getBoundingClientRect().top <= offset) {
+          activeId = sec.id;
+        }
+      }
+      setActiveLink(activeId);
+    };
+
+    let ticking = false;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(() => {
+            syncActiveSection();
+            ticking = false;
+          });
+        }
+      },
+      { passive: true }
+    );
+    window.addEventListener('hashchange', () => {
+      const hashId = window.location.hash.replace('#', '');
+      if (hashId) setActiveLink(hashId);
+    });
+    syncActiveSection();
   }
 
   // Copy coordinates helper
