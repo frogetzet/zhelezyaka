@@ -70,6 +70,37 @@
     revealTargets.forEach((el) => el.classList.add('is-in'));
   }
 
+  // Highlight active section in mobile quick-jump bar
+  const sectionLinks = Array.from(document.querySelectorAll('[data-section-link]'));
+  const observedSections = sectionLinks
+    .map((link) => document.getElementById(link.dataset.sectionLink))
+    .filter(Boolean);
+
+  if (observedSections.length && 'IntersectionObserver' in window) {
+    const setActiveLink = (id) => {
+      sectionLinks.forEach((link) => {
+        if (link.dataset.sectionLink === id) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    };
+
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveLink(entry.target.id);
+          }
+        });
+      },
+      { rootMargin: '-25% 0px -60% 0px', threshold: 0 }
+    );
+
+    observedSections.forEach((sec) => sectionObserver.observe(sec));
+  }
+
   // Copy coordinates helper
   const copyBtn = document.getElementById('copy-coords');
   const coordsText = document.getElementById('coords-text');
