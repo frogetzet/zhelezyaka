@@ -1,0 +1,118 @@
+@font-face {
+  font-family: "Tektur";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 900;
+  src: url("./assets/fonts/tektur-cyrillic-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: "Tektur";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 900;
+  src: url("./assets/fonts/tektur-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 900;
+  src: url("./assets/fonts/golos-text-cyrillic-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 900;
+  src: url("./assets/fonts/golos-text-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+
+  --text-display-s: clamp(2.125rem, 3.4vw + 0.5rem, 3.5rem);
+  --text-phone: clamp(1.625rem, 3.2vw + 0.5rem, 3.25rem);
+  --text-display: clamp(3rem, 5.2vw + 1rem, 5.5rem);
+  --text-section: clamp(2.25rem, 2.6vw + 1rem, 3.35rem);
+  --text-title: clamp(1.25rem, 0.8vw + 0.875rem, 1.5625rem);
+  --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.3125rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --container: 1440px;
+  --gutter: 64px;
+  --gap-columns: 32px;
+  --section-gap-s: 120px;
+  --section-gap: 144px;
+  --section-gap-l: 176px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  --color-paper: oklch(11% 0.011 24);
+  --color-paper-2: oklch(15% 0.013 24);
+  --color-paper-3: oklch(20% 0.015 24);
+  --color-ink: oklch(95% 0.008 24);
+  --color-ink-2: oklch(81% 0.010 24);
+  --color-muted: oklch(68% 0.012 24);
+  --color-rule: oklch(27% 0.018 24);
+  --color-rule-strong: oklch(40% 0.020 24);
+  --color-accent: oklch(53% 0.21 24);
+  --color-accent-hover: oklch(59% 0.21 24);
+  --color-accent-ink: oklch(98% 0.005 24);
+  --color-accent-dim: oklch(53% 0.21 24 / 0.14);
+  --color-focus: oklch(68% 0.20 24);
+  --color-error: oklch(56% 0.21 24);
+  --color-success: oklch(60% 0.14 150);
+
+  --color-scrim-strong: oklch(9% 0.011 24 / 0.94);
+  --color-scrim-mid: oklch(9% 0.011 24 / 0.72);
+  --color-scrim-edge: oklch(9% 0.011 24 / 0.20);
+  --color-photo-outline: oklch(95% 0.008 24 / 0.10);
+  --color-backdrop: oklch(6% 0.010 24 / 0.86);
+
+  --font-display: "Tektur", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Golos Text", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-display);
+
+  --radius-card: 4px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --rule-accent: 2px;
+  --tracking-display: -0.02em;
+}
