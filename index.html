@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Желеzяка: круглосуточный шиномонтаж и автосервис в деревне Дорожно</title>
+  <meta name="description" content="Круглосуточный шиномонтаж, автосервис и свой магазин запчастей Желеzяка в деревне Дорожно Новгородского округа. Ворота выше 3 метров. Запись по телефону +7 (911) 600-02-27.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#main" class="brand-mark" aria-label="Желеzяка, на главную">
+        <svg class="brand-emblem" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M2 4H18V7.5L8.2 12.5H18V16H2V12.5L11.8 7.5H2V4Z" fill="currentColor"/>
+        </svg>
+        <span>Желеzяка</span>
+      </a>
+
+      <nav aria-label="Разделы сайта">
+        <ul class="nav-links">
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#workshop">Бокс и запчасти</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:+79116000227" class="btn btn-quiet btn-nav">+7 (911) 600-02-27</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="./assets/images/photo-2.jpg" alt="" width="1280" height="960" fetchpriority="high">
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-main">
+          <h1 id="hero-heading" class="hero-title">Шиномонтаж и автосервис в Дорожно</h1>
+          <p class="hero-lede">Круглосуточный бокс для легковых машин и фургонов, рядом свой магазин запчастей.</p>
+          <div class="hero-actions">
+            <a href="tel:+79116000227" class="btn btn-primary">Позвонить +7 (911) 600-02-27</a>
+            <a href="#services" class="btn btn-quiet">Посмотреть услуги</a>
+          </div>
+        </div>
+
+        <dl class="hero-ledger">
+          <div class="hero-ledger-item">
+            <dt>Круглосуточно</dt>
+            <dd>Принимаем с трассы днём и ночью, без выходных</dd>
+          </div>
+          <div class="hero-ledger-item">
+            <dt>Ворота выше 3 м</dt>
+            <dd>Заезжают гружёные «Газели» и высокие фургоны</dd>
+          </div>
+          <div class="hero-ledger-item">
+            <dt>5,0 на Яндекс Картах</dt>
+            <dd>94 оценки и 58 реальных отзывов водителей</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="services" class="section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head" data-reveal style="--i: 0">
+          <h2 id="services-heading">Что чиним и зачем это нужно</h2>
+          <p>Выберите раздел, чтобы посмотреть состав работ и понять, к чему приводит отложенный ремонт.</p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Разделы услуг" data-reveal style="--i: 1">
+          <button type="button" class="tab-btn" role="tab" id="tab-tires" aria-selected="true" aria-controls="panel-tires">Шиномонтаж</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-oil" aria-selected="false" aria-controls="panel-oil" tabindex="-1">Замена масла и ТО</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-engine" aria-selected="false" aria-controls="panel-engine" tabindex="-1">Двигатель и КПП</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-electric" aria-selected="false" aria-controls="panel-electric" tabindex="-1">Электрика и диагностика</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-parts" aria-selected="false" aria-controls="panel-parts" tabindex="-1">Автозапчасти</button>
+        </div>
+
+        <div id="panel-tires" class="tab-panel" role="tabpanel" aria-labelledby="tab-tires">
+          <div class="service-list">
+            <article class="service-row">
+              <h3>Сезонная переобувка и балансировка</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Снимаем и меняем резину, проверяем вентили и посадку борта, балансируем колёса на цифровом станке Sivik.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Уходит биение в руль на трассе, не разбивает ступичные подшипники и подвеску, шина стирается ровно.</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-row">
+              <h3>Ремонт проколов, порезов и правка дисков</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Ставим жгуты, грибки и кордовые заплатки с вулканизацией, выправляем вмятины на стальных и литых дисках.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Чтобы колесо не травило воздух на скорости и не пришлось покупать новую покрышку после ямы или самореза.</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-row">
+              <h3>Шиномонтаж «Газелей» и фургонов</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Работаем с усиленной грузовой резиной и колёсами микроавтобусов, проверяем давление и затягиваем крепёж с нужным моментом.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>На гружёной машине кривой диск или слабая затяжка быстро ведут к перегреву и разрыву колеса на ходу.</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+
+          <figure class="tab-figure">
+            <div class="photo-frame photo-frame-service">
+              <img src="./assets/images/photo-8.jpg" alt="Цифровой балансировочный станок Sivik в боксе Желеzяки" width="960" height="720" loading="lazy">
+            </div>
+            <figcaption class="photo-caption">Балансировочный станок Sivik в нашем шиномонтажном боксе.</figcaption>
+          </figure>
+        </div>
+
+        <div id="panel-oil" class="tab-panel" role="tabpanel" aria-labelledby="tab-oil" hidden>
+          <div class="service-list">
+            <article class="service-row">
+              <h3>Замена моторного масла и фильтра</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Сливаем отработку, меняем масляный фильтр и шайбу пробки, заливаем свежее масло по допуску двигателя. На крыло кладём защитную накидку.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Старое масло теряет вязкость и оставляет нагар. Если тянуть с заменой, быстро изнашиваются вкладыши, распредвал и поршневые кольца.</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-row">
+              <h3>Замена антифриза, тормозной жидкости и масла в КПП</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Проверяем плотность и состояние жидкостей, полностью сливаем и прокачиваем систему, осматриваем патрубки и хомуты на течи.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Свежий антифриз спасает мотор от перегрева на трассе, а нормальная тормозная жидкость не вскипает при резком торможении.</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-row">
+              <h3>Замена воздушного, топливного и салонного фильтров</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Снимаем забитые фильтры, чистим корпус и ставим новые. Расходники сразу берём из своего магазина рядом.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Двигатель ровно тянет, не растёт расход топлива и не забиваются форсунки грязью из бака.</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+
+          <figure class="tab-figure">
+            <div class="photo-frame photo-frame-service">
+              <img src="./assets/images/photo-6.jpg" alt="Замена масла с защитной накидкой на крыле в автосервисе Желеzяка" width="960" height="720" loading="lazy">
+            </div>
+            <figcaption class="photo-caption">Замена масла в боксе с защитной накидкой на крыле автомобиля.</figcaption>
+          </figure>
+        </div>
+
+        <div id="panel-engine" class="tab-panel" role="tabpanel" aria-labelledby="tab-engine" hidden>
+          <div class="service-list">
+            <article class="service-row">
+              <h3>Дефектовка и ремонт двигателя</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Снимаем и разбираем мотор на стенде, промеряем коленвал, цилиндры и головку блока, меняем изношенные детали и собираем обратно.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Находим точную причину стука, дыма или потери тяги и восстанавливаем узел вместо покупки другого двигателя.</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-row">
+              <h3>Ремонт КПП, замена сцепления и маховика</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Снимаем коробку передач, проверяем выжимной подшипник, корзину, диск сцепления и сальники, меняем изношенные части.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Передачи включаются без хруста, машина не буксует в горку под грузом и не встанет с порванным сцеплением на трассе.</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-row">
+              <h3>Ремонт подвески и тормозов</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Поднимаем машину, проверяем люфты, меняем шаровые, рычаги, ступичные подшипники, колодки и тормозные диски.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Уходят стуки на ямах, машину не тянет в сторону при торможении и не съедает новую резину.</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+
+          <figure class="tab-figure">
+            <div class="photo-frame photo-frame-service">
+              <img src="./assets/images/photo-7.jpg" alt="Разобранный блок цилиндров двигателя на стенде в Желеzяке" width="960" height="540" loading="lazy">
+            </div>
+            <figcaption class="photo-caption">Разобранный блок двигателя на стенде при дефектовке.</figcaption>
+          </figure>
+        </div>
+
+        <div id="panel-electric" class="tab-panel" role="tabpanel" aria-labelledby="tab-electric" hidden>
+          <div class="service-list">
+            <article class="service-row">
+              <h3>Ремонт генератора и стартера</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Проверяем напряжение зарядки и цепь пуска, снимаем генератор или стартер, меняем щётки, реле, подшипники или ставим новый узел.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Без зарядки машина быстро высаживает аккумулятор и глохнет прямо на дороге.</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-row">
+              <h3>Компьютерная диагностика и поиск обрывов</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Читаем ошибки блоков управления, смотрим живые показания датчиков и руками проверяем проводку, массы и разъёмы.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Чтобы не тратить деньги на замену исправных датчиков наугад, а сразу найти сгоревшее реле или перетёртый провод.</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+
+          <figure class="tab-figure">
+            <div class="photo-frame photo-frame-service">
+              <img src="./assets/images/photo-5.jpg" alt="Автомобиль на двухстоечном подъёмнике в боксе Желеzяки" width="960" height="720" loading="lazy">
+            </div>
+            <figcaption class="photo-caption">Осмотр и диагностика автомобиля на подъёмнике в светлом боксе.</figcaption>
+          </figure>
+        </div>
+
+        <div id="panel-parts" class="tab-panel" role="tabpanel" aria-labelledby="tab-parts" hidden>
+          <div class="service-list">
+            <article class="service-row">
+              <h3>Свой магазин масел, аккумуляторов и запчастей</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Подбираем моторные масла, фильтры, аккумуляторы, ремни, свечи и детали ходовой из наличия или быстро привозим под заказ.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Не нужно вызывать такси в незнакомом районе и объезжать авторынки. Деталь сразу идёт в работу на подъёмник.</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-row">
+              <h3>Комплектующие для коммерческих машин</h3>
+              <dl class="service-dl">
+                <div class="service-dl-part">
+                  <dt>Что делаем</dt>
+                  <dd>Держим ходовые позиции для отечественных авто, иномарок, рабочих «Газелей» и микроавтобусов.</dd>
+                </div>
+                <div class="service-dl-part">
+                  <dt>Зачем нужно</dt>
+                  <dd>Гружёный фургон не стоит сутками на обочине в ожидании подшипника, патрубка или генератора.</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+
+          <figure class="tab-figure">
+            <div class="photo-frame photo-frame-service">
+              <img src="./assets/images/photo-4.jpg" alt="Собственный магазин автозапчастей с маслами и аккумуляторами" width="960" height="720" loading="lazy">
+            </div>
+            <figcaption class="photo-caption">Свой магазин автозапчастей: масла, фильтры и аккумуляторы в наличии.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="workshop" class="section section-surface" aria-labelledby="workshop-heading">
+      <div class="container">
+        <div class="section-head" data-reveal style="--i: 0">
+          <h2 id="workshop-heading">Высокий бокс и запчасти на месте</h2>
+          <p>Реальные снимки из деревни Дорожно: высокий въезд для коммерческих фургонов и свой торговый зал с расходниками.</p>
+        </div>
+
+        <div class="workshop-layout">
+          <figure class="tab-figure" data-reveal style="--i: 1">
+            <div class="photo-frame photo-frame-tall">
+              <img src="./assets/images/photo-10.jpg" alt="Высокий коммерческий фургон Fiat Ducato с обтекателем внутри бокса Желеzяки" width="720" height="960" loading="lazy">
+            </div>
+            <figcaption class="photo-caption">Фургон с высоким обтекателем заезжает прямо в отапливаемый бокс.</figcaption>
+          </figure>
+
+          <div class="workshop-column" data-reveal style="--i: 2">
+            <ol class="workshop-facts">
+              <li>
+                <div>
+                  <h3>Ворота выше трёх метров</h3>
+                  <p>В обычный гараж гружёная «Газель» или высокий Ducato не проходит. У нас потолок и ворота рассчитаны на коммерческий транспорт.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Свой магазин автозапчастей</h3>
+                  <p>Масла, фильтры, аккумуляторы и ходовые запчасти берём прямо в соседнем магазине, без накруток и долгого ожидания доставки.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Дефектовка при владельце</h3>
+                  <p>Показываем снятый узел и точную причину поломки до начала сборки, чтобы вы понимали объём работ и итоговую цену заранее.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Круглосуточный приём с трассы</h3>
+                  <p>Если поломка застала вечером или ночью под Великим Новгородом, звоните заранее: дождёмся, загоним машину в тепло и разберёмся.</p>
+                </div>
+              </li>
+            </ol>
+
+            <figure class="workshop-store-figure">
+              <div class="photo-frame photo-frame-wide">
+                <img src="./assets/images/photo-4.jpg" alt="Полки с моторными маслами и аккумуляторами в магазине автозапчастей Желеzяка" width="960" height="600" loading="lazy">
+              </div>
+              <figcaption class="photo-caption">Собственный магазин запчастей, масел и аккумуляторов рядом с сервисом.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="reviews-top" data-reveal style="--i: 0">
+          <div class="section-head">
+            <h2 id="reviews-heading">Отзывы с Яндекс Карт</h2>
+            <p>Живые слова водителей, которые реально чинились в Дорожно.</p>
+          </div>
+
+          <div class="rating-block">
+            <span class="rating-figure">5,0</span>
+            <div class="rating-details">
+              <strong>94 оценки, 58 отзывов</strong>
+              <span class="rating-source">Данные карточки в Яндекс Картах</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-asymmetric">
+          <article class="review-lead" data-reveal style="--i: 1">
+            <blockquote>«Я сломался в районе 21:00 на загруженной газели в 35 км от Великого Новгорода на трассе по дороге в Москву. Дозвонился в автосервис, Сергей сказал, что дождутся меня, и я кое-как 20 км пути до сервиса при скорости 40 км/ч добрался своим ходом. Меня сразу загнали в бокс, при условии высоты машины 3 метра, далеко не в каждом сервисе есть такие высокие въездные ворота. Профессионально быстро сняли коробку передач, сцепление, маховик и точно сразу определили причину, сломало коленвал в двигателе. У Сергея с его командой свой магазин автозапчастей поблизости, где закупили все запчасти, в этот же день двигатель был уже отремонтирован. В итоге ещё ночь и в обед следующего дня мой автомобиль был на ходу и поехал, как никогда не ехал!»</blockquote>
+            <div class="review-meta">
+              <span class="review-author">Алексей Г.</span>
+              <time class="review-date" datetime="2025-10-29">29 октября 2025</time>
+            </div>
+          </article>
+
+          <div class="reviews-stack" data-reveal style="--i: 2">
+            <article class="review-entry">
+              <blockquote>«Приехали из Москвы в Новгородский район с маленькими детьми навестить родственников. По пути потёк антифриз и пробили колесо. Нашли ближайший сервис в 20 км, приехали в выходной день, нас приняли и устранили прокол, так ещё и посмотрели причину протечки. В понедельник в магазине заказали запчасть, а во вторник Сергей уже всё починил. До Москвы обратно доехали без приключений.»</blockquote>
+              <div class="review-meta">
+                <span class="review-author">Юлия Алиева</span>
+                <time class="review-date" datetime="2026-07-20">20 июля 2026</time>
+              </div>
+            </article>
+
+            <article class="review-entry">
+              <blockquote>«Случилась беда, умер генератор по пути в Москву, с горем пополам дотянул до этого сервиса. На сервисе оказался сам хозяин сервиса, он же мастер, очень помог, съездили с ним к нему в магазин запчастей (магазин тоже его), взяли нужные запчасти и всё починили. Я очень доволен и сервисом, и человеческим отношением. Единственное, нужно звонить заранее, так как ещё и магазин.»</blockquote>
+              <div class="review-meta">
+                <span class="review-author">Антон С.</span>
+                <time class="review-date" datetime="2026-04-17">17 апреля 2026</time>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="reviews-footer" data-reveal style="--i: 3">
+          <a href="https://yandex.ru/maps/org/zhelezyaka/44459282254/reviews/" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">Все 58 отзывов на Яндекс Картах</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section section-contacts" aria-labelledby="contacts-heading">
+      <div class="container contacts-grid">
+        <div class="contacts-lead" data-reveal style="--i: 0">
+          <div class="section-head">
+            <h2 id="contacts-heading">Позвоните мастеру перед выездом</h2>
+            <p>Формы и заявки на сайте мы не держим. Наберите напрямую: сразу скажем, свободен ли подъёмник и есть ли нужные детали в магазине.</p>
+          </div>
+
+          <a href="tel:+79116000227" class="phone-display">+7 (911) 600-02-27</a>
+
+          <div class="hero-actions">
+            <a href="tel:+79116000227" class="btn btn-primary">Позвонить сейчас</a>
+            <a href="https://yandex.ru/maps/org/zhelezyaka/44459282254/" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">Маршрут на Яндекс Картах</a>
+          </div>
+        </div>
+
+        <dl class="contact-dl" data-reveal style="--i: 1">
+          <div class="contact-dl-row">
+            <dt>Адрес бокса</dt>
+            <dd>Новгородский муниципальный округ, Пролетарское городское поселение, деревня Дорожно</dd>
+          </div>
+          <div class="contact-dl-row">
+            <dt>График работы</dt>
+            <dd>Ежедневно, круглосуточно (24/7). Перед выездом лучше позвонить заранее</dd>
+          </div>
+          <div class="contact-dl-row">
+            <dt>Координаты для навигатора</dt>
+            <dd class="coords-row">
+              <span id="coords-text">58.415736, 31.801109</span>
+              <button type="button" class="copy-btn" id="copy-coords">Скопировать</button>
+            </dd>
+          </div>
+          <div class="contact-dl-row">
+            <dt>Прямой телефон</dt>
+            <dd>+7 (911) 600-02-27</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#main" class="brand-mark" aria-label="Желеzяка, наверх">Желеzяка</a>
+        <span class="footer-place">Деревня Дорожно, Новгородский округ</span>
+      </div>
+
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="open-privacy">Политика конфиденциальности (152-ФЗ)</button>
+        <a href="https://yandex.ru/maps/org/zhelezyaka/44459282254/" target="_blank" rel="noopener noreferrer">Карточка в Яндекс Картах</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="privacy-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="privacy-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="privacy-title">Политика конфиденциальности и обработки персональных данных (152-ФЗ)</h2>
+        <button type="button" class="modal-close" id="close-privacy" aria-label="Закрыть политику конфиденциальности">Закрыть</button>
+      </div>
+      <div class="modal-body">
+        <p>Настоящая Политика подготовлена в соответствии с требованиями Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» и описывает порядок работы с данными посетителей сайта автосервиса «Желеzяка».</p>
+
+        <h3>1. Сведения об операторе</h3>
+        <p>Оператор персональных данных: <span class="placeholder-field">[ИП / ООО «Наименование организации»]</span>.<br>
+        ИНН: <span class="placeholder-field">[ИНН]</span>, ОГРН / ОГРНИП: <span class="placeholder-field">[ОГРН / ОГРНИП]</span>.<br>
+        Адрес оказания услуг: Новгородский муниципальный округ, Пролетарское городское поселение, деревня Дорожно.<br>
+        Телефон: +7 (911) 600-02-27. Электронная почта по вопросам ПДн: <span class="placeholder-field">[email@example.ru]</span>.</p>
+
+        <h3>2. Сбор и обработка данных</h3>
+        <p>На сайте отсутствуют формы обратной связи, поля для ввода имени или телефона и регистрация пользователей. Связь с автосервисом происходит по инициативе посетителя через прямой телефонный звонок на номер +7 (911) 600-02-27.</p>
+        <p>Сведения, которые водитель сообщает по телефону (имя, номер телефона, марка автомобиля, описание неисправности), используются только для записи в бокс, ремонта и подбора автозапчастей.</p>
+
+        <h3>3. Отсутствие сторонних шрифтов и трансграничной передачи</h3>
+        <p>Для соблюдения 152-ФЗ сайт не подключает Google Fonts, зарубежные CDN, рекламные пиксели и внешние системы аналитики. Все шрифты (Tektur и Golos Text), таблицы стилей и фотографии загружаются локально с сервера сайта без передачи данных посетителей третьим лицам за пределы РФ.</p>
+
+        <h3>4. Права субъекта персональных данных</h3>
+        <p>Посетитель вправе запросить сведения об обработке своих данных, потребовать их уточнения или удаления, обратившись к оператору по указанному выше телефону или электронной почте.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
